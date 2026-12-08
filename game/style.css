@@ -1,0 +1,5 @@
+html, body { margin: 0; padding: 0; background: #070b1a; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; font-family: Verdana, Geneva, sans-serif; }
+#wrap { text-align: center; }
+canvas { display: block; width: min(1280px, 100vw); height: auto; background: #0a2e1a; border-radius: 6px; box-shadow: 0 0 40px rgba(0, 229, 255, 0.15); }
+#hint { color: #8fa3c8; font-size: 13px; padding: 10px 0 0; letter-spacing: 0.3px; }
